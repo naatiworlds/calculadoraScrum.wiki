@@ -2,11 +2,13 @@
 - [roles](./scrum#roles)
 - [ciclo del Sprint](./scrum#ciclo-sprint)
 - [Registro reuniones](./scrum#registro-reuniones)
+
 [Formación](./formacion.md)
 - [mongo](./scrum#roles)
 - [node](./scrum#roles)
 - [express](./scrum#roles)
 - [retos](./scrum#roles)
+
 [Proyecto](./proyecto.md)
 - [retos](./scrum#roles)
 - [retos](./scrum#roles)
